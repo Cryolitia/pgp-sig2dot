@@ -106,6 +106,7 @@
                   installShellFiles,
                   pkg-config,
                   curl,
+                  aws-lc,
                   openssl,
                   nettle,
                   sqlite,
@@ -135,6 +136,7 @@
                     openssl
                     nettle
                     sqlite
+                    aws-lc
                   ] ++ lib.optionals stdenv.hostPlatform.isDarwin [ curl ];
 
                   postInstall = lib.optionalString (stdenv.buildPlatform.canExecute stdenv.hostPlatform) ''
